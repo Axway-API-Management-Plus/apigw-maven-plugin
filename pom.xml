@@ -68,7 +68,7 @@
 		<maven-plugin-tools.version>3.10.2</maven-plugin-tools.version>		
 
 		<commons-text.version>1.11.0</commons-text.version>
-		<jackson.version>2.16.1</jackson.version>
+		<jackson.version>2.22.0</jackson.version>
 		<plexus-archiver.version>4.8.0</plexus-archiver.version>
 
 		<maven.wagon.http.pool>false</maven.wagon.http.pool>
